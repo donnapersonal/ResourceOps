@@ -1,0 +1,18 @@
+package com.resourceops.common.enums;
+
+public enum ResourceRequestStatus {
+    DRAFT,
+    SUBMITTED,
+    PENDING_APPROVAL,
+    PENDING_PLATFORM_APPROVAL,
+    PENDING_SECURITY_APPROVAL,
+    APPROVED,
+    REJECTED,
+    PROVISIONING,
+    ACTIVE,
+    PROVISION_FAILED,
+    CANCELLED,
+    EXPIRED,
+    DEPROVISIONING,
+    DELETED
+}
